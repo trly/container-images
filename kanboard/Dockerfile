@@ -1,4 +1,4 @@
-FROM docker.io/kanboard/kanboard:v1.2.58
+FROM docker.io/kanboard/kanboard:v1.2.60
 
 RUN apk update --no-cache && apk upgrade --no-cache
 
